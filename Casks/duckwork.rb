@@ -1,6 +1,6 @@
 cask "duckwork" do
-  version "0.8.2"
-  sha256 "2fd12910fe74488a4ba45b61b62ffe87cc531812d9246f769cbc1b6652919cbf"
+  version "0.8.3"
+  sha256 "34bf7f299463edaff478b37ee8dc0eb021f84a7e3ea1cfc4129deb7c45346a13"
 
   url "https://downloads.duckwork.ai/Duckwork-#{version}.zip"
   name "Duckwork"
